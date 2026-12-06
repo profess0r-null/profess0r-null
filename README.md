@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0151F9,100:0F172A&height=160&section=header&text=Sakibul%20Hasan%20Talukder&fontSize=38&fontColor=ffffff&fontAlignY=38" width="100%" alt="Sakibul Hasan Talukder" />
 
 <a href="https://github.com/profess0r-null">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=3B82F6&center=true&vCenter=true&width=760&lines=Cybersecurity+%26+Web+Security+Researcher;Creator+of+Profess0rPay+%28Self-Hosted+Fintech%29;Red+Teaming+%E2%80%A2+PHP+%E2%80%A2+Android+%E2%80%A2+Open-Source" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=3B82F6&center=true&vCenter=true&width=760&lines=Cybersecurity+Student+%26+Web+Security+Learner;Creator+of+Profess0rPay+%28Self-Hosted+Fintech%29;Red+Teaming+%E2%80%A2+PHP+%E2%80%A2+Android+%E2%80%A2+Open-Source" alt="Typing SVG" />
 </a>
 
 <p>
@@ -26,7 +26,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science student at **Cumilla Polytechnic Institute**
-- 🔴 Focused on **Web Application Security**, **Red Teaming**, and **Responsible Disclosure**
+- 🔴 Learning **Web Application Security**, **Red Teaming**, and **Ethical Hacking**
 - 💳 Building **self-hosted fintech & automation tools** that remove middlemen and fees
 - 🌱 Currently sharpening offensive security labs (**TryHackMe** / **HTB**) & scalable backend architecture
 
