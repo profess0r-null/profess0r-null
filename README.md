@@ -65,11 +65,6 @@
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=profess0r-null&theme=tokyonight" width="100%" alt="GitHub Profile Details" />
-</div>
-
-<br />
 
 <div align="center">
   <img height="175" src="https://streak-stats.demolab.com?user=profess0r-null&theme=tokyonight&hide_border=true&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&background=0D1117" alt="GitHub Streak" />
