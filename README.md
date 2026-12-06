@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0151F9,100:0F172A&height=175&section=header&text=Sakibul%20Hasan%20Talukder&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20Enthusiast%20%E2%80%A2%20Open-Source%20Builder%20%E2%80%A2%20Web%20%26%20Android%20Dev&descAlignY=62&descSize=16" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0151F9,100:0F172A&height=160&section=header&text=Sakibul%20Hasan%20Talukder&fontSize=38&fontColor=ffffff&fontAlignY=38" width="100%" alt="Sakibul Hasan Talukder" />
 
 <a href="https://github.com/profess0r-null">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=3B82F6&center=true&vCenter=true&width=760&lines=Cybersecurity+%26+Web+Security+Researcher;Creator+of+Profess0rPay+%28Self-Hosted+Fintech%29;Red+Teaming+%E2%80%A2+PHP+%E2%80%A2+Android+%E2%80%A2+Open-Source" alt="Typing SVG" />
@@ -66,14 +66,14 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=profess0r-null&theme=tokyonight&hide_border=true&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&background=0D1117" alt="GitHub Streak" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=profess0r-null&layout=compact&theme=tokyonight&hide_border=true&title_color=3B82F6&bg_color=0D1117" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=profess0r-null&theme=tokyonight" width="100%" alt="GitHub Profile Details" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=profess0r-null&bg_color=0D1117&color=93C5FD&line=3B82F6&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  <img height="175" src="https://streak-stats.demolab.com?user=profess0r-null&theme=tokyonight&hide_border=true&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&background=0D1117" alt="GitHub Streak" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=profess0r-null&theme=tokyonight" alt="Top Languages" />
 </div>
 
 ---
