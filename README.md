@@ -8,33 +8,15 @@
 
 <p>
   <a href="https://www.profess0r-null.xyz/">
-    <img src="https://img.shields.io/badge/Portfolio-profess0r--null.xyz-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://t.me/profess0r_null">
-    <img src="https://img.shields.io/badge/Telegram-@profess0r__null-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="https://t.me/profess0rpay_bot">
-    <img src="https://img.shields.io/badge/Support_Bot-@profess0rpay__bot-0EA5E9?style=for-the-badge&logo=telegram&logoColor=white" alt="Support Bot" />
-  </a>
-</p>
-
-<p>
-  <a href="https://github.com/profess0r-null?tab=repositories">
-    <img src="https://img.shields.io/github/stars/profess0r-null?affiliations=OWNER&style=for-the-badge&logo=github&color=F59E0B&label=Stars" alt="GitHub Stars" />
-  </a>
-  <a href="https://github.com/profess0r-null/profess0rpay/releases/latest">
-    <img src="https://img.shields.io/github/v/release/profess0r-null/profess0rpay?style=for-the-badge&logo=github&color=2563EB&label=Profess0rPay" alt="Profess0rPay Latest Release" />
-  </a>
-  <a href="https://github.com/profess0r-null?tab=followers">
-    <img src="https://img.shields.io/github/followers/profess0r-null?style=for-the-badge&logo=github&color=8B5CF6&label=Followers" alt="GitHub Followers" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=profess0r-null&color=16A34A&style=for-the-badge&label=Views" alt="Profile Views" />
-</p>
-
-<p>
   <a href="https://tryhackme.com/p/profess0r.null">
-    <img src="https://tryhackme-badges.s3.amazonaws.com/profess0r.null.png" alt="TryHackMe Badge" />
+    <img src="https://img.shields.io/badge/TryHackMe-1E293B?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=profess0r-null&color=16A34A&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </p>
 
 </div>
