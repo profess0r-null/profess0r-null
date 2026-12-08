@@ -39,6 +39,7 @@
 | **💳 Profess0rPay v2.0** | Self-hosted multi-brand payment gateway for bKash, Nagad, Rocket, Bangla QR, Banks & Crypto with 0% fees, WooCommerce/WHMCS/SMM plugins & Telegram alerts. | `PHP` `MySQL` `JS` | [Repo](https://github.com/profess0r-null/profess0rpay) &bull; [Release](https://github.com/profess0r-null/profess0rpay/releases/latest) |
 | **📱 Profess0rPay Companion** | Open-source Android app syncing real-time payment SMS from 21 official MFS & bank senders over HTTPS with strict privacy filtering & QR pairing. | `Java` `Android` | [Repo](https://github.com/profess0r-null/profess0rpay-app) &bull; [APK](https://github.com/profess0r-null/profess0rpay-app/releases/latest) |
 | **📊 Hisab Tracker PRO** | Personal finance, receivables/payables (Hisab), multi-wallet expense tracker & budgeting PWA in Bangla + English. | `JS` `PWA` `Supabase` | [Repo](https://github.com/profess0r-null/hisabtrackerpro) &bull; [Live App](https://hisabtracker.profess0r-null.xyz/) |
+| **📈 GitPulse** | Private hybrid GitHub analytics dashboard (Localhost PHP + Vercel/Static) tracking Views, Clones, Release Downloads, Referrers, Stargazers & permanent history with zero DB. | `PHP` `JS` `Chart.js` | [Repo](https://github.com/profess0r-null/gitpulse) &bull; [Quick Start](https://github.com/profess0r-null/gitpulse#quick-start-30-seconds) |
 
 ---
 
